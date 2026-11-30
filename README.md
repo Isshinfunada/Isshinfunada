@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://note.com/yoyogip/n/n2e2bae3f3b98"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="【おすすめ書籍】RANGE(レンジ)知識の「幅」が最強の武器になる｜よよぎ｜読書メモと本選び"></picture></a><br>
-<a href="https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ"></picture></a><br>
-<a href="https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする"></picture></a><br>
-<a href="https://zenn.dev/karamage/articles/506ee10c5fdc59"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="ルールを増やすな、検証を自動化しろ"></picture></a><br>
-<a href="https://zenn.dev/yamachan0625/books/ddd-hands-on/viewer/chapter4_domain_modeling"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="ドメインモデリング｜【DDD入門】TypeScript × ドメイン駆動設計ハンズオン"></picture></a>
+<a href="https://note.com/workdrawer/n/n0254f2e152dd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="システム要件定義/基本設計のおすすめのUdemy教材5選｜workdrawer"></picture></a><br>
+<a href="https://note.com/yoyogip/n/n2e2bae3f3b98"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="【おすすめ書籍】RANGE(レンジ)知識の「幅」が最強の武器になる｜よよぎ｜読書メモと本選び"></picture></a><br>
+<a href="https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ"></picture></a><br>
+<a href="https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする"></picture></a><br>
+<a href="https://zenn.dev/karamage/articles/506ee10c5fdc59"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="ルールを増やすな、検証を自動化しろ"></picture></a>
 <!-- END:reading -->
 </div>
 
