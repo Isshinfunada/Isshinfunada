@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://zenn.dev/happy_elements/articles/ba33693ccc1228"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した"></picture></a><br>
-<a href="https://forest.watch.impress.co.jp/docs/news/2160294.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はA…"></picture></a><br>
-<a href="https://note.com/workdrawer/n/n0254f2e152dd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="システム要件定義/基本設計のおすすめのUdemy教材5選｜workdrawer"></picture></a><br>
-<a href="https://note.com/yoyogip/n/n2e2bae3f3b98"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="【おすすめ書籍】RANGE(レンジ)知識の「幅」が最強の武器になる｜よよぎ｜読書メモと本選び"></picture></a><br>
-<a href="https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ"></picture></a>
+<a href="https://note.com/hsy2015/n/nd584edee66a7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="golden testはなぜ「golden」と呼ばれるのか｜Yuta Hoshino"></picture></a><br>
+<a href="https://zenn.dev/happy_elements/articles/ba33693ccc1228"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した"></picture></a><br>
+<a href="https://forest.watch.impress.co.jp/docs/news/2160294.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="ノートアプリ「Obsidian」に公式コネクター、「Claude」「ChatGPT」に繋げてAIの“知識”に／幅広いAIエージェントと連携、ただしアプリ本体はA…"></picture></a><br>
+<a href="https://note.com/workdrawer/n/n0254f2e152dd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="システム要件定義/基本設計のおすすめのUdemy教材5選｜workdrawer"></picture></a><br>
+<a href="https://note.com/yoyogip/n/n2e2bae3f3b98"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="【おすすめ書籍】RANGE(レンジ)知識の「幅」が最強の武器になる｜よよぎ｜読書メモと本選び"></picture></a>
 <!-- END:reading -->
 </div>
 
