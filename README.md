@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://zenn.dev/rai0/articles/5982d9223ddfa0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="DDDとオニオンアーキテクチャで設計するディレクトリ構造ガイド"></picture></a><br>
-<a href="https://note.com/note_fumi/n/nd54aa182209e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="ヘキサゴナルアーキテクチャを組もうとしたけど一周回った話｜fumi"></picture></a><br>
-<a href="https://qiita.com/suzuki0430/items/6e9d070bb529f4d91500"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="【Go】Hexagonal Architectureに関するまとめと実装例 - Qiita"></picture></a><br>
-<a href="https://note.com/hsy2015/n/nd584edee66a7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="golden testはなぜ「golden」と呼ばれるのか｜Yuta Hoshino"></picture></a><br>
-<a href="https://zenn.dev/happy_elements/articles/ba33693ccc1228"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した"></picture></a>
+<a href="https://zenn.dev/135yshr/articles/4415a24c8a2820"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="コンテキストマップを描いてからコードを書く〜戦略的DDDのすすめ〜"></picture></a><br>
+<a href="https://qiita.com/k-kanno/items/0fd88fb7146ea29e7b77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="モジュラーモノリスは銀の弾丸ではない - Qiita"></picture></a><br>
+<a href="https://zenn.dev/rai0/articles/5982d9223ddfa0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="DDDとオニオンアーキテクチャで設計するディレクトリ構造ガイド"></picture></a><br>
+<a href="https://note.com/note_fumi/n/nd54aa182209e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="ヘキサゴナルアーキテクチャを組もうとしたけど一周回った話｜fumi"></picture></a><br>
+<a href="https://qiita.com/suzuki0430/items/6e9d070bb529f4d91500"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="【Go】Hexagonal Architectureに関するまとめと実装例 - Qiita"></picture></a>
 <!-- END:reading -->
 </div>
 
