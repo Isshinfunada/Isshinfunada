@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://qiita.com/k-kanno/items/0fd88fb7146ea29e7b77"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="モジュラーモノリスは銀の弾丸ではない - Qiita"></picture></a><br>
-<a href="https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="空気が重かったチームを、愚者のふりをして立て直した話 - Qiita"></picture></a><br>
-<a href="https://zenn.dev/135yshr/articles/4415a24c8a2820"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="コンテキストマップを描いてからコードを書く〜戦略的DDDのすすめ〜"></picture></a><br>
-<a href="https://zenn.dev/rai0/articles/5982d9223ddfa0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="DDDとオニオンアーキテクチャで設計するディレクトリ構造ガイド"></picture></a><br>
-<a href="https://note.com/note_fumi/n/nd54aa182209e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="ヘキサゴナルアーキテクチャを組もうとしたけど一周回った話｜fumi"></picture></a>
+<a href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="今年使ったGo周りの技術スタック"></picture></a><br>
+<a href="https://zenn.dev/peoplex_blog/articles/github-pr-artifacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="GitHub の新機能 PR artifacts を色々試してみた"></picture></a><br>
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="Accurate, robust transcription for real-world audio"></picture></a><br>
+<a href="https://zenn.dev/mesi/articles/88ff0f11a631c6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="基本情報技術者を取得してから「見える世界」が変わった話をしようか"></picture></a><br>
+<a href="https://zenn.dev/mkj/articles/f7dd45ec09a336"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="AIで仕事は速くなったのに、なぜ私たちは疲れるのか"></picture></a>
 <!-- END:reading -->
 </div>
 
