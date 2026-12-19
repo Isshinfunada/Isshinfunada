@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="今年使ったGo周りの技術スタック"></picture></a><br>
-<a href="https://zenn.dev/peoplex_blog/articles/github-pr-artifacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="GitHub の新機能 PR artifacts を色々試してみた"></picture></a><br>
-<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="Accurate, robust transcription for real-world audio"></picture></a><br>
-<a href="https://zenn.dev/mesi/articles/88ff0f11a631c6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="基本情報技術者を取得してから「見える世界」が変わった話をしようか"></picture></a><br>
-<a href="https://zenn.dev/mkj/articles/f7dd45ec09a336"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="AIで仕事は速くなったのに、なぜ私たちは疲れるのか"></picture></a>
+<a href="https://speakerdeck.com/mosa_siru/building-products-with-soul-now-more-than-ever"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="今だからこそ話したい、 プロダクトに魂をこめるということ Building Products with Soul — Now More Than Ever"></picture></a><br>
+<a href="https://speakerdeck.com/nrryuya/kiyatutiatuhusu-du-kasu-i-number-toha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="キャッチアップ速度が速い #とは"></picture></a><br>
+<a href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="今年使ったGo周りの技術スタック"></picture></a><br>
+<a href="https://zenn.dev/peoplex_blog/articles/github-pr-artifacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="GitHub の新機能 PR artifacts を色々試してみた"></picture></a><br>
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="Accurate, robust transcription for real-world audio"></picture></a>
 <!-- END:reading -->
 </div>
 
