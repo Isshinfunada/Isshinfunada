@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://note.com/keitauehara/n/ne86ee870f37c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="1年の抱負をビンゴで作ろう 2026ver.｜うえはらけいた &#124; 漫画家"></picture></a><br>
-<a href="https://zenn.dev/mizchi/articles/all-in-on-cline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="CLINEに全部賭けろ"></picture></a><br>
-<a href="https://zenn.dev/nkmak/articles/cycompe-2026-retrospective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="CYCOMPE 2026 参加記"></picture></a><br>
-<a href="https://speakerdeck.com/mosa_siru/building-products-with-soul-now-more-than-ever"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="今だからこそ話したい、 プロダクトに魂をこめるということ Building Products with Soul — Now More Than Ever"></picture></a><br>
-<a href="https://speakerdeck.com/nrryuya/kiyatutiatuhusu-du-kasu-i-number-toha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="キャッチアップ速度が速い #とは"></picture></a>
+<a href="https://qiita.com/forks/items/323c1ccd3949d591c942"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="🧠ドーパミン中毒者向けKintone 『ドパガキントーン』 - Qiita"></picture></a><br>
+<a href="https://note.com/keitauehara/n/ne86ee870f37c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="1年の抱負をビンゴで作ろう 2026ver.｜うえはらけいた &#124; 漫画家"></picture></a><br>
+<a href="https://zenn.dev/mizchi/articles/all-in-on-cline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="CLINEに全部賭けろ"></picture></a><br>
+<a href="https://zenn.dev/nkmak/articles/cycompe-2026-retrospective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="CYCOMPE 2026 参加記"></picture></a><br>
+<a href="https://speakerdeck.com/mosa_siru/building-products-with-soul-now-more-than-ever"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="今だからこそ話したい、 プロダクトに魂をこめるということ Building Products with Soul — Now More Than Ever"></picture></a>
 <!-- END:reading -->
 </div>
 
