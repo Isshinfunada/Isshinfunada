@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://speakerdeck.com/mosa_siru/building-products-with-soul-now-more-than-ever"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="今だからこそ話したい、 プロダクトに魂をこめるということ Building Products with Soul — Now More Than Ever"></picture></a><br>
-<a href="https://speakerdeck.com/nrryuya/kiyatutiatuhusu-du-kasu-i-number-toha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="キャッチアップ速度が速い #とは"></picture></a><br>
-<a href="https://zenn.dev/aqyuki/articles/2026-go-tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="今年使ったGo周りの技術スタック"></picture></a><br>
-<a href="https://zenn.dev/peoplex_blog/articles/github-pr-artifacts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="GitHub の新機能 PR artifacts を色々試してみた"></picture></a><br>
-<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="Accurate, robust transcription for real-world audio"></picture></a>
+<a href="https://note.com/keitauehara/n/ne86ee870f37c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="1年の抱負をビンゴで作ろう 2026ver.｜うえはらけいた &#124; 漫画家"></picture></a><br>
+<a href="https://zenn.dev/mizchi/articles/all-in-on-cline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="CLINEに全部賭けろ"></picture></a><br>
+<a href="https://zenn.dev/nkmak/articles/cycompe-2026-retrospective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="CYCOMPE 2026 参加記"></picture></a><br>
+<a href="https://speakerdeck.com/mosa_siru/building-products-with-soul-now-more-than-ever"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="今だからこそ話したい、 プロダクトに魂をこめるということ Building Products with Soul — Now More Than Ever"></picture></a><br>
+<a href="https://speakerdeck.com/nrryuya/kiyatutiatuhusu-du-kasu-i-number-toha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="キャッチアップ速度が速い #とは"></picture></a>
 <!-- END:reading -->
 </div>
 
