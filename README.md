@@ -30,9 +30,9 @@
 <!-- START:reading -->
 <a href="https://zenn.dev/knowledgework/articles/1e176605a3c6e3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="静的解析からみるGoの過去と未来"></picture></a><br>
 <a href="https://note.com/howdy39/n/n03edc0e3f608"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39"></picture></a><br>
-<a href="https://zenn.dev/nkmak/articles/cycompe-2026-retrospective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="CYCOMPE 2026 参加記"></picture></a><br>
-<a href="https://qiita.com/forks/items/323c1ccd3949d591c942"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="🧠ドーパミン中毒者向けKintone 『ドパガキントーン』 - Qiita"></picture></a><br>
-<a href="https://note.com/keitauehara/n/ne86ee870f37c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="1年の抱負をビンゴで作ろう 2026ver.｜うえはらけいた &#124; 漫画家"></picture></a>
+<a href="https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="Anthropic が発表した新言語 Rattle が気になったので覗いてみた"></picture></a><br>
+<a href="https://zenn.dev/nkmak/articles/cycompe-2026-retrospective"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="CYCOMPE 2026 参加記"></picture></a><br>
+<a href="https://qiita.com/forks/items/323c1ccd3949d591c942"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="🧠ドーパミン中毒者向けKintone 『ドパガキントーン』 - Qiita"></picture></a>
 <!-- END:reading -->
 </div>
 
