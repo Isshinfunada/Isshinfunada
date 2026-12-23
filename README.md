@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://qiita.com/gababy_00/items/92c5bf84b569e0344cc3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="Kintone Documentation MCPサーバーでAIのクエリミスを防ぐ - Qiita"></picture></a><br>
-<a href="https://zenn.dev/sdb_blog/articles/ai-politeness-persona"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた"></picture></a><br>
-<a href="https://zenn.dev/kubell/articles/af4c83ade8dc0a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み"></picture></a><br>
-<a href="https://zenn.dev/knowledgework/articles/1e176605a3c6e3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="静的解析からみるGoの過去と未来"></picture></a><br>
-<a href="https://note.com/howdy39/n/n03edc0e3f608"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="ログインにはMFAをかけるのに、SaaSのAPIキーは単体で叩けていいのかという話｜Tatsuya Nakano / howdy39"></picture></a>
+<a href="https://qiita.com/mu2in/items/1f5d5cd084966c0ce53a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="Kintoneで2027年の運勢を占おう⛩️ - Qiita"></picture></a><br>
+<a href="https://qiita.com/gababy_00/items/92c5bf84b569e0344cc3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="Kintone Documentation MCPサーバーでAIのクエリミスを防ぐ - Qiita"></picture></a><br>
+<a href="https://zenn.dev/sdb_blog/articles/ai-politeness-persona"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた"></picture></a><br>
+<a href="https://zenn.dev/kubell/articles/af4c83ade8dc0a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み"></picture></a><br>
+<a href="https://zenn.dev/knowledgework/articles/1e176605a3c6e3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="静的解析からみるGoの過去と未来"></picture></a>
 <!-- END:reading -->
 </div>
 
