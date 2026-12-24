@@ -28,11 +28,11 @@
 
 <div align="center">
 <!-- START:reading -->
-<a href="https://zenn.dev/saikoukiroku/articles/cdbaef89934439"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="なぜAIの文は読みにくいのか、友達理論で分析する"></picture></a><br>
-<a href="https://zenn.dev/progate/articles/progate-browser-os-overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="Progate の演習環境はブラウザーの中の自作 OS で動いている"></picture></a><br>
-<a href="https://zenn.dev/steelydylan/articles/progate-browser-os-overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="Progate の演習環境はブラウザーの中の自作 OS で動いている"></picture></a><br>
-<a href="https://zenn.dev/progate/articles/when-to-use-wasm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="その処理 wasm で書く？ JS で書く？"></picture></a><br>
-<a href="https://zenn.dev/iototaku/articles/deb065a8ddb58a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="さようならRails"></picture></a>
+<a href="https://zenn.dev/iototaku/articles/deb065a8ddb58a"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-1-dark.svg"><img src="assets/cards/recent-reading-1-light.svg" width="800" alt="さようならRails"></picture></a><br>
+<a href="https://zenn.dev/saikoukiroku/articles/cdbaef89934439"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-2-dark.svg"><img src="assets/cards/recent-reading-2-light.svg" width="800" alt="なぜAIの文は読みにくいのか、友達理論で分析する"></picture></a><br>
+<a href="https://zenn.dev/progate/articles/progate-browser-os-overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-3-dark.svg"><img src="assets/cards/recent-reading-3-light.svg" width="800" alt="Progate の演習環境はブラウザーの中の自作 OS で動いている"></picture></a><br>
+<a href="https://zenn.dev/steelydylan/articles/progate-browser-os-overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-4-dark.svg"><img src="assets/cards/recent-reading-4-light.svg" width="800" alt="Progate の演習環境はブラウザーの中の自作 OS で動いている"></picture></a><br>
+<a href="https://zenn.dev/progate/articles/when-to-use-wasm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recent-reading-5-dark.svg"><img src="assets/cards/recent-reading-5-light.svg" width="800" alt="その処理 wasm で書く？ JS で書く？"></picture></a>
 <!-- END:reading -->
 </div>
 
