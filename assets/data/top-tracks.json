@@ -21,17 +21,17 @@
     "url": "https://music.youtube.com/watch?v=Fnt8GZDs6p4"
   },
   {
-    "title": "Brand New Sunset",
-    "artist": "Hi-STANDARD",
-    "plays": 4,
-    "last_played": "2026-12-22T04:05:27Z",
-    "url": "https://music.youtube.com/watch?v=j1nb4JfpJvM"
-  },
-  {
     "title": "三文小説 - Sanmon Shosetsu",
     "artist": "King Gnu",
     "plays": 4,
     "last_played": "2026-12-19T10:05:37Z",
     "url": "https://music.youtube.com/watch?v=aVEbhdZFjLs"
+  },
+  {
+    "title": "Eureka",
+    "artist": "04 Limited Sazabys",
+    "plays": 3,
+    "last_played": "2026-12-25T00:05:30Z",
+    "url": "https://music.youtube.com/watch?v=_c_sP_gWWT8"
   }
 ]
