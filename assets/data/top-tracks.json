@@ -2,8 +2,8 @@
   {
     "title": "湯気 - Yuge",
     "artist": "Gen Hoshino",
-    "plays": 9,
-    "last_played": "2026-12-28T09:05:22Z",
+    "plays": 10,
+    "last_played": "2026-12-29T09:05:00Z",
     "url": "https://music.youtube.com/watch?v=6APMyvgVw-Q"
   },
   {
@@ -12,6 +12,13 @@
     "plays": 6,
     "last_played": "2026-12-27T09:05:29Z",
     "url": "https://music.youtube.com/watch?v=Fnt8GZDs6p4"
+  },
+  {
+    "title": "ザッツ！超常 - That's!Chojo",
+    "artist": "M!LK",
+    "plays": 4,
+    "last_played": "2026-12-29T09:05:03Z",
+    "url": "https://music.youtube.com/watch?v=fE6_K8o0jhI"
   },
   {
     "title": "恋、はじめました。",
@@ -26,12 +33,5 @@
     "plays": 3,
     "last_played": "2026-12-27T09:05:37Z",
     "url": "https://music.youtube.com/watch?v=j1nb4JfpJvM"
-  },
-  {
-    "title": "溶けない - Tokenai",
-    "artist": "Macaroni Empitsu",
-    "plays": 3,
-    "last_played": "2026-12-27T09:05:31Z",
-    "url": "https://music.youtube.com/watch?v=2keViezwong"
   }
 ]
